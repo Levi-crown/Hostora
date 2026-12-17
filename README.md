@@ -5,8 +5,8 @@
 <h1 align="center">Hostora</h1>
 
 <p align="center">
-  <b>Git hosting on your Raspberry Pi, or in the cloud. Ongoing project, not finished yet.</b><br>
-  <sub>Push to GitHub and Hostora builds the site, puts it online and sets up HTTPS.</sub>
+  <b>Build your own unlimited web hosting using a Raspberry Pi. Ongoing project, not finished yet.</b><br>
+  <sub>Host as many websites and apps as you want at home with custom domains and HTTPS, or use Hostora Cloud if you don't have a Pi yet.</sub>
 </p>
 
 > [!NOTE]
@@ -64,21 +64,21 @@
 
 ## About
 
-Hostora puts your websites online straight from a GitHub repository. Connect a repo, push to your branch, and Hostora clones the code, builds it, and gives it a live address with HTTPS.
+Hostora lets you turn a Raspberry Pi into your own web hosting server. Plug in a Pi at home, run one command, and you can host as many websites and apps as your hardware can handle, with no site caps, no bandwidth tiers and no monthly hosting bill.
 
-Most hosting platforms put free sites to sleep, charge as soon as you need a small backend, or leave you fighting router settings when you try to self-host on home fiber. Hostora gives you a way around that, whether you have your own hardware or not.
+Most hosting platforms lock free accounts to a few static sites, put projects to sleep, or start charging the moment you add a small backend. With Hostora, your Raspberry Pi becomes your own host with custom domains and automatic HTTPS. Even on home fiber behind CGNAT (like PLDT, Globe or Converge), it sets up a Cloudflare Tunnel config so your sites stay reachable online without opening ports on your router.
 
-There are two editions. **Hostora Local** runs on your own Raspberry Pi. You flash Raspberry Pi OS Lite, run one install command, and the Pi becomes your own host with no account, no monthly bill and no site limits. If your home internet is behind CGNAT on PLDT, Globe or Converge, it generates a Cloudflare Tunnel config so your custom domains still work without opening router ports. **Hostora Cloud** is for anyone without a Pi. You sign in, pick a GitHub repo and deploy to Fly.io, with free static hosting on Hobby and paid plans for always-on server apps.
+There are two editions. **Hostora Local** runs completely on your own Raspberry Pi with no account and no limits. **Hostora Cloud** is for anyone who does not have a Pi yet, letting you host static sites for free on the Hobby plan or run always-on server apps on paid plans.
 
-I am building Hostora in the Philippines, and it is still a work in progress. The dashboard, real Raspberry Pi installs and live cloud deploys are not finished yet, so this page only shows the public site for now.
+I am building Hostora in the Philippines, and it is still a work in progress. The dashboard, real Raspberry Pi installs and cloud hosting are not finished yet, so this page only shows the public site for now.
 
 ## What it does
 
-### Git deployments
+### Hosting and deployments
 
-- Reads `package.json` and picks build settings for Vite, React, Vue, Svelte, SvelteKit, Astro, Next.js, Express, Hono and plain HTML.
-- Triggers a new build on every push through signed GitHub webhooks.
-- Streams build logs as they run, keeps deployment history and lets you roll back to an earlier build.
+- Detects build settings from `package.json` for Vite, React, Vue, Svelte, SvelteKit, Astro, Next.js, Express, Hono and plain HTML.
+- Rebuilds your site whenever you update your code, with live build logs, deployment history and instant rollbacks.
+- Runs static sites and backend server apps side by side on the same Pi.
 
 ### Domains behind any ISP
 
