@@ -64,14 +64,13 @@
 
 ## About
 
-Hostora deploys websites straight from a GitHub repository. Push to a branch, and Hostora clones the code, builds it, puts it online and sets up HTTPS.
+Hostora puts your websites online straight from a GitHub repository. Connect a repo, push to your branch, and Hostora clones the code, builds it, and gives it a live address with HTTPS.
 
-It comes in two editions that share the same server core:
+Most hosting platforms put free sites to sleep, charge as soon as you need a small backend, or leave you fighting router settings when you try to self-host on home fiber. Hostora gives you a way around that, whether you have your own hardware or not.
 
-- Hostora Local runs on your own Raspberry Pi. One command installs Bun, Git, Caddy, a firewall and the Hostora service, turning the Pi into a self-hosted deployment server with no account and no site limits.
-- Hostora Cloud is for anyone without a Pi. You sign in, pick a GitHub repository and deploy to Fly.io. Static sites are free on the Hobby plan, and always-on server apps run on paid plans.
+There are two editions. **Hostora Local** runs on your own Raspberry Pi. You flash Raspberry Pi OS Lite, run one install command, and the Pi becomes your own host with no account, no monthly bill and no site limits. If your home internet is behind CGNAT on PLDT, Globe or Converge, it generates a Cloudflare Tunnel config so your custom domains still work without opening router ports. **Hostora Cloud** is for anyone without a Pi. You sign in, pick a GitHub repo and deploy to Fly.io, with free static hosting on Hobby and paid plans for always-on server apps.
 
-I am building Hostora in the Philippines as an ongoing project. The dashboard, real hardware installs and cloud deploys are still in progress, so the screenshots and tour above only cover the public site for now.
+I am building Hostora in the Philippines, and it is still a work in progress. The dashboard, real Raspberry Pi installs and live cloud deploys are not finished yet, so this page only shows the public site for now.
 
 ## What it does
 
